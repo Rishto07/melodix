@@ -37,7 +37,7 @@ import org.koin.core.logger.Level
 import org.simpmusic.crashlytics.configCrashlytics
 import java.lang.reflect.Field
 
-class SimpMusicApplication :
+class MelodixApplication :
     Application(),
     KoinComponent,
     SingletonImageLoader.Factory {
@@ -52,7 +52,7 @@ class SimpMusicApplication :
         configCrashlytics(this, BuildKonfig.sentryDsn)
         startKoin {
             androidLogger(level = Level.DEBUG)
-            androidContext(this@SimpMusicApplication)
+            androidContext(this@MelodixApplication)
             loadAllModules()
             loadKoinModules(viewModelModule)
         }

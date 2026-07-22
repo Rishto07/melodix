@@ -20,7 +20,7 @@ android {
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.maxrave.simpmusic"
+        applicationId = "com.melodix.player"
         minSdk = 26
         targetSdk = 36
         versionCode =
@@ -174,7 +174,7 @@ dependencies {
 }
 
 sentry {
-    org.set("simpmusic")
+    org.set("melodix")
     projectName.set("android")
     ignoredFlavors.set(setOf("foss"))
     ignoredBuildTypes.set(setOf("debug"))

@@ -9,7 +9,7 @@ This applies to all conversations in this project. The user is using Max plan so
 
 ## 📋 Project Overview
 
-**SimpMusic** is a FOSS (Free and Open Source Software) YouTube Music client for Android and Desktop, built with Compose Multiplatform.
+**Melodix** (based on SimpMusic) is a FOSS (Free and Open Source Software) YouTube Music client for Android and Desktop, built with Compose Multiplatform.
 
 ### Main Purpose
 - Stream music from YouTube Music and YouTube for free, ad-free, with background playback
@@ -418,6 +418,8 @@ See `CODE_OF_CONDUCT.md`
 ---
 
 ## 🎯 Quick Start for AI Agents
+
+**Note**: This fork is named **Melodix**. All user-facing branding has been updated, but internal package names (com.maxrave.*, org.simpmusic.*) in the core/ submodule remain unchanged for compatibility with the upstream repository.
 
 When working with this project:
 

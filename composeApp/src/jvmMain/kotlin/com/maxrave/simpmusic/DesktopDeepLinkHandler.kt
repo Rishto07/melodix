@@ -14,18 +14,18 @@ import java.io.File
  * and the first instance reads it on restore.
  *
  * Supported URI patterns:
- * - simpmusic://open-app?url=<encoded_url>  (redirected from website)
- * - simpmusic://watch?v=VIDEO_ID            (direct scheme)
- * - simpmusic://playlist?list=PLAYLIST_ID   (direct scheme)
- * - simpmusic://channel/CHANNEL_ID          (direct scheme)
- * - simpmusic://album?id=ALBUM_ID           (direct scheme)
- * - https://simpmusic.org/app/...            (web URL passed via args)
+ * - melodix://open-app?url=<encoded_url>   (redirected from website)
+ * - melodix://watch?v=VIDEO_ID             (direct scheme)
+ * - melodix://playlist?list=PLAYLIST_ID    (direct scheme)
+ * - melodix://channel/CHANNEL_ID           (direct scheme)
+ * - melodix://album?id=ALBUM_ID            (direct scheme)
+ * - https://melodix.app/app/...             (web URL passed via args)
  */
 object DesktopDeepLinkHandler {
     private const val TAG = "DesktopDeepLinkHandler"
 
     private val pendingUriFile: File by lazy {
-        File(System.getProperty("java.io.tmpdir"), "simpmusic_pending_deeplink.txt")
+        File(System.getProperty("java.io.tmpdir"), "melodix_pending_deeplink.txt")
     }
 
     private var cached: String? = null

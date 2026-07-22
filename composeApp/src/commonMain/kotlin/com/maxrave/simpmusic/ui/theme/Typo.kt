@@ -42,87 +42,107 @@ fun typo(
 
     val typo =
         Typography(
-            /***
-             * This typo().is use for the title of the Playlist, Artist, Song, Album, etc. in Home, Mood, Genre, Playlist, etc.
-             */
             titleSmall =
                 TextStyle(
-                    fontSize = 13.sp,
-                    fontWeight = FontWeight.SemiBold,
+                    fontSize = 14.sp,
+                    fontWeight = FontWeight.Medium,
                     fontFamily = fontFamily,
                     color = titleColor,
+                    letterSpacing = 0.sp,
                 ),
             titleMedium =
                 TextStyle(
-                    fontSize = 18.sp,
+                    fontSize = 16.sp,
                     fontWeight = FontWeight.SemiBold,
                     fontFamily = fontFamily,
                     color = titleColor,
+                    letterSpacing = 0.sp,
                 ),
             titleLarge =
                 TextStyle(
-                    fontSize = 25.sp,
+                    fontSize = 22.sp,
+                    fontWeight = FontWeight.Bold,
+                    fontFamily = fontFamily,
+                    color = titleColor,
+                    letterSpacing = 0.sp,
+                ),
+            bodySmall =
+                TextStyle(
+                    fontSize = 12.sp,
+                    fontWeight = FontWeight.Normal,
+                    fontFamily = fontFamily,
+                    color = bodyColor,
+                    lineHeight = 16.sp,
+                ),
+            bodyMedium =
+                TextStyle(
+                    fontSize = 14.sp,
+                    fontWeight = FontWeight.Normal,
+                    fontFamily = fontFamily,
+                    color = bodyColor,
+                    lineHeight = 20.sp,
+                ),
+            bodyLarge =
+                TextStyle(
+                    fontSize = 16.sp,
+                    fontWeight = FontWeight.Normal,
+                    fontFamily = fontFamily,
+                    color = bodyColor,
+                    lineHeight = 24.sp,
+                ),
+            displayLarge =
+                TextStyle(
+                    fontSize = 28.sp,
+                    fontWeight = FontWeight.Bold,
+                    fontFamily = fontFamily,
+                    color = titleColor,
+                    letterSpacing = (-0.5).sp,
+                ),
+            displayMedium =
+                TextStyle(
+                    fontSize = 24.sp,
                     fontWeight = FontWeight.Bold,
                     fontFamily = fontFamily,
                     color = titleColor,
                 ),
-            bodySmall =
-                TextStyle(
-                    fontSize = 11.sp,
-                    fontWeight = FontWeight.Normal,
-                    fontFamily = fontFamily,
-                    color = bodyColor,
-                ),
-            bodyMedium =
-                TextStyle(
-                    fontSize = 13.sp,
-                    fontWeight = FontWeight.Normal,
-                    fontFamily = fontFamily,
-                    color = bodyColor,
-                ),
-            bodyLarge =
-                TextStyle(
-                    fontSize = 18.sp,
-                    fontWeight = FontWeight.Normal,
-                    fontFamily = fontFamily,
-                    color = bodyColor,
-                ),
-            displayLarge =
+            headlineLarge =
                 TextStyle(
                     fontSize = 20.sp,
-                    fontWeight = FontWeight.Normal,
+                    fontWeight = FontWeight.Bold,
                     fontFamily = fontFamily,
-                    color = bodyColor,
+                    color = titleColor,
                 ),
             headlineMedium =
                 TextStyle(
-                    fontSize = 20.sp,
-                    fontWeight = FontWeight.Bold,
+                    fontSize = 18.sp,
+                    fontWeight = FontWeight.SemiBold,
                     fontFamily = fontFamily,
                     color = bodyColor,
                 ),
-            headlineLarge =
-                TextStyle(
-                    fontSize = 23.sp,
-                    fontWeight = FontWeight.Bold,
-                    fontFamily = fontFamily,
-                    color = bodyColor,
-                ),
-            labelMedium =
-                TextStyle(
-                    fontSize = 16.sp,
-                    fontWeight = FontWeight.Bold,
-                    fontFamily = fontFamily,
-                    color = bodyColor,
-                ),
-            labelSmall =
+            labelLarge =
                 TextStyle(
                     fontSize = 14.sp,
                     fontWeight = FontWeight.SemiBold,
                     fontFamily = fontFamily,
                     color = bodyColor,
+                    letterSpacing = 0.5.sp,
                 ),
-            // ...
+            labelMedium =
+                TextStyle(
+                    fontSize = 13.sp,
+                    fontWeight = FontWeight.Medium,
+                    fontFamily = fontFamily,
+                    color = bodyColor,
+                    letterSpacing = 0.5.sp,
+                ),
+            labelSmall =
+                TextStyle(
+                    fontSize = 11.sp,
+                    fontWeight = FontWeight.Medium,
+                    fontFamily = fontFamily,
+                    color = bodyColor,
+                    letterSpacing = 0.5.sp,
+                ),
         )
     return typo
 }

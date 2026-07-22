@@ -123,10 +123,10 @@ fun CreditScreen(
         Spacer(modifier = Modifier.height(10.dp))
 
         CompositionLocalProvider(LocalMinimumInteractiveComponentSize provides Dp.Unspecified) {
-            // Website button
+            // Original project button
             TextButton(
                 onClick = {
-                    openUrl("https://simpmusic.org")
+                    openUrl("https://github.com/maxrave-dev/SimpMusic")
                 },
                 modifier =
                     Modifier
@@ -157,7 +157,7 @@ fun CreditScreen(
                 }
             }
 
-            // GitHub button
+            // Original SimpMusic GitHub button
             TextButton(
                 onClick = {
                     openUrl("https://github.com/maxrave-dev/SimpMusic")
